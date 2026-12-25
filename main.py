@@ -6,7 +6,7 @@ ENTRY = "Plain Patch. Sold to: Solo game devs shipping a patch this week. Price:
 
 def main() -> None:
     assert ENTRY.strip() == ENTRY and ENTRY
-    assert 1 <= len(ENTRY) + 1 <= 1000, len(ENTRY)
+    assert 1 <= len(ENTRY) + 1 <= 1000, len(ENTRY)  # +1 for trailing newline, gate counts it
     assert '90 out of 100, it stays' in ENTRY
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
